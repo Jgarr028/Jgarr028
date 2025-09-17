@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello Hello Hello Hello!
+## I'm so excited to finally be here!
+## Maybe I'm a little embarrassed
+## But
+## It's Alright!
+## It's Alright!
+
 
 <!--
 **Jgarr028/Jgarr028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
